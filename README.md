@@ -1,0 +1,2 @@
+# game-accelerator
+git init
